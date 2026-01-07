@@ -10,4 +10,4 @@
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
-4 View your app: https://http://localhost:3000/
+4 View your app: https://localhost:3000/
