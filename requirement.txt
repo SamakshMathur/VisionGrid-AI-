@@ -1,0 +1,41 @@
+# VisionGrid AI - Project Requirements & Setup
+
+## 1. System Requirements
+- Node.js (LTS Version 20.x or higher recommended)
+- NPM (comes with Node.js) or Yarn
+- Modern Web Browser (Chrome, Edge, Firefox, or Safari)
+
+## 2. Recommended Development Environment
+- Visual Studio Code (VS Code)
+- VS Code Extensions:
+    * Live Server (by Ritwick Dey) - To serve index.html directly.
+    * ES7+ React/Redux/React-Native snippets - For better DX.
+    * Tailwind CSS IntelliSense - For styling support.
+
+## 3. Core Libraries & Dependencies (Auto-managed via Import Map in index.html)
+The project currently loads these via ESM.sh, but for a production build, these would be required:
+- React (^19.2.3)
+- ReactDOM (^19.2.3)
+- @google/genai (^1.34.0) - For Gemini 3 Pro and Flash models.
+- Lucide React (^0.561.0) - For UI iconography.
+- Framer Motion (^12.23.26) - For cinematic animations.
+- Recharts (^3.6.0) - For data visualization.
+- html-to-image (1.11.11) - For dashboard exports.
+- Tailwind CSS (v3.4) - For styling.
+
+## 4. API Key Requirement
+- A valid Google Gemini API Key is required to power the "Strategic Core" and AI Copilot.
+- Obtain a key from: https://aistudio.google.com/
+- Note: The app expects this key via `process.env.API_KEY`. If running through a local bundler (like Vite), add it to your `.env` file.
+
+## 5. Local Execution Steps
+Option A (Live Server - Easiest):
+1. Open the project folder in VS Code.
+2. Right-click `index.html` and select "Open with Live Server".
+3. The app will load with external dependencies fetched via the browser.
+
+Option B (Node/Vite - Professional):
+1. Initialize npm: `npm init -y`
+2. Install dependencies: `npm install react react-dom @google/genai lucide-react framer-motion recharts html-to-image`
+3. Install Vite: `npm install -D vite`
+4. Run dev server: `npx vite`

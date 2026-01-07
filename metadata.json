@@ -1,0 +1,7 @@
+{
+  "name": "VisionGrid AI",
+  "description": "Professional Data Intelligence SaaS with personality-driven AI copilot and automated narratives.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
